@@ -1,0 +1,6 @@
+id,label,url,use,status,note
+homedepot-home,Home Depot 首页,https://www.homedepot.com/,公共页,candidate,需人工核实（2026-12-15 生成）
+homedepot-search,Home Depot 搜索（模板）,https://www.homedepot.com/s/{keyword},关键词/竞品/价格,candidate,需人工核实（2026-12-15 生成）
+homedepot-suppliers,Home Depot 供应商门户（1P）,https://suppliers.homedepot.com/,入驻门户,candidate,需人工核实（2026-12-15 生成）
+homedepot-marketplace,Home Depot Marketplace,https://marketplace.homedepot.com/,渠道页,candidate,需人工核实（2026-12-15 生成）
+homedepot-help,Home Depot 帮助,https://www.homedepot.com/help,规则/退货,candidate,需人工核实（2026-12-15 生成）
